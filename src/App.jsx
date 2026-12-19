@@ -77,7 +77,7 @@ export default function App() {
       {!ready && (
         <div className="loader">
           <div className="loader-card">
-            <div className="brand">G+1 Residence</div>
+            <div className="brand">Karthika Residence</div>
             <div className="sub">Preparing the 3D model…</div>
             <div className="bar"><div style={{ width: `${Math.round(progress.p * 100)}%` }} /></div>
             <div className="msg">{progress.msg}</div>
@@ -89,7 +89,7 @@ export default function App() {
         <>
           <header className="topbar">
             <div className="title">
-              <span className="brand">G+1 Residence</span>
+              <span className="brand">Karthika Residence</span>
               <span className="meta">20′ × 43′5″ house · 22′ × 100′ plot</span>
             </div>
             <nav className="seg" aria-label="View">

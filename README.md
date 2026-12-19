@@ -1,6 +1,6 @@
-# G+1 Residence — 3D Architectural Visualisation
+# Karthika Residence — 3D Architectural Visualisation
 
-Interactive, photoreal 3D model of a G+1 house built from the client's floor plan (20′ × 43′-5″ house on a 22′ × 100′ plot): furnished interiors, exterior and landscaping, day/evening lighting, floor cut-aways and a first-person walkthrough.
+Interactive, photoreal 3D model of Karthika Residence, a G+1 house built from the client's floor plan (20′ × 43′-5″ house on a 22′ × 100′ plot): furnished interiors, exterior and landscaping, day/evening lighting, floor cut-aways and a first-person walkthrough.
 
 **Live:** https://karthikanagaraj26.github.io/Home/
 
