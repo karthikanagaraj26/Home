@@ -50,6 +50,12 @@ export async function generateTextures({ aniso = 4, maxSize = 1024, onProgress }
     onProgress?.(++done / names.length);
   };
   const db = await openDB();
+  // drop textures cached by older versions so storage never holds more than one set
+  try {
+    const st = db?.transaction('tex', 'readwrite').objectStore('tex');
+    const rq = st?.getAllKeys();
+    if (rq) rq.onsuccess = () => { for (const k of rq.result) if (typeof k === 'string' && !k.startsWith(CACHE_VERSION + '/')) st.delete(k); };
+  } catch { /* optional */ }
   const todo = [];
   await Promise.all(names.map(async (n) => {
     const size = sizeOf(n); const hit = await idbGet(db, `${CACHE_VERSION}/${n}@${size}`);

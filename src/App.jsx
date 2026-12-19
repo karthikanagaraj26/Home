@@ -64,6 +64,7 @@ export default function App() {
   const toggleTime = () => { const v = !evening; setEvening(v); engine.current?.setTime(v ? 1 : 0); };
   const pickQuality = (q) => { setQuality(q); engine.current?.setQuality(q); };
   const tour = () => { if (touring) engine.current?.stopTour(); else engine.current?.startTour(); if (phone) setRoomsOpen(false); };
+  useEffect(() => { if (phone) { setShowPerf(false); setMapOpen(false); } }, [phone]);
   const go = (id) => { engine.current?.goTo(id); if (phone) setRoomsOpen(false); };
 
   const vp = Object.fromEntries(VIEWPOINTS.map((v) => [v.id, v]));
@@ -134,7 +135,7 @@ export default function App() {
           )}
 
           {mapOpen && <Minimap engine={engine} />}
-          {showPerf && <PerfPanel engine={engine} bench={bench} onBench={() => engine.current?.benchmark()} />}
+          {showPerf && <PerfPanel engine={engine} bench={bench} compact={phone} onBench={() => engine.current?.benchmark()} />}
           {detail && <div className="detail">{detail}</div>}
           {mode === 'walk' && phone && <Joystick engine={engine} />}
 

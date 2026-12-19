@@ -118,9 +118,12 @@ select.pill option { background: #1a1c20; color: var(--txt); }
   .minimap { left: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); padding: 4px; border-radius: 10px; }
   .minimap canvas { height: 150px !important; width: auto !important; }
 
-  .perf { right: 8px; left: auto; top: auto; bottom: calc(160px + env(safe-area-inset-bottom)); min-width: 0; max-width: calc(100% - 16px); font-size: 10.5px; padding: 6px 9px; }
+  .perf { right: 8px; left: auto; top: 128px; bottom: auto; min-width: 0; max-width: calc(100% - 16px); font-size: 10.5px; padding: 6px 9px; z-index: 7; }
+  .perf-pill { border-radius: 14px; padding: 5px 10px; font: 11px/1.3 ui-monospace, Consolas, monospace; color: #dcd8d0; background: rgba(10,11,13,0.6); }
+  .perf-open { padding-top: 8px; }
+  .perf-x { position: absolute; right: 4px; top: 0; background: none; border: 0; color: var(--dim); font-size: 18px; line-height: 1; padding: 4px 6px; }
   .detail { top: auto; bottom: calc(12px + env(safe-area-inset-bottom)); font-size: 11px; }
-  .roomtag { top: 142px; bottom: auto; font-size: 12.5px; padding: 6px 14px; max-width: calc(100% - 24px); overflow: hidden; text-overflow: ellipsis; }
+  .roomtag { top: 162px; bottom: auto; font-size: 12.5px; padding: 6px 14px; max-width: calc(100% - 24px); overflow: hidden; text-overflow: ellipsis; }
 
   .sheet { left: 8px; right: 8px; width: auto; top: 140px; bottom: calc(8px + env(safe-area-inset-bottom)); z-index: 9; }
   .sheet.notes table { margin: 0 10px 12px; font-size: 11.5px; }
